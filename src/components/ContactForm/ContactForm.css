@@ -1,0 +1,304 @@
+.cform {
+  padding: 0 12px 12px;
+}
+
+.cform__frame {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 64px;
+  align-items: start;
+  padding: 96px 56px;
+  border-radius: var(--radius-xl);
+  background: linear-gradient(135deg, #f3eee7 0%, #e4dccf 100%);
+}
+
+/* Intro */
+.cform__intro {
+  position: sticky;
+  top: 120px;
+  max-width: 520px;
+}
+
+.cform__eyebrow {
+  margin: 0 0 22px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: rgba(35, 31, 29, 0.5);
+}
+
+.cform__title {
+  margin: 0;
+  font-size: clamp(44px, 5.4vw, 80px);
+  font-weight: 300;
+  letter-spacing: -0.035em;
+  line-height: 1;
+}
+
+.cform__line {
+  display: block;
+}
+
+.cform__word-mask {
+  display: inline-block;
+  overflow: hidden;
+  padding-bottom: 0.14em;
+  margin-bottom: -0.14em;
+  margin-right: 0.22em;
+  vertical-align: top;
+}
+
+.cform__word {
+  display: inline-block;
+}
+
+.cform__word.is-accent {
+  color: var(--accent);
+}
+
+.cform__rule {
+  display: block;
+  width: 72px;
+  height: 2px;
+  margin: 36px 0 28px;
+  background: var(--accent);
+  transform-origin: left;
+}
+
+.cform__lead {
+  margin: 0;
+  font-size: 19px;
+  line-height: 1.6;
+  color: rgba(35, 31, 29, 0.82);
+}
+
+/* Card */
+.cform__card {
+  padding: 40px;
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(16px) saturate(130%);
+  -webkit-backdrop-filter: blur(16px) saturate(130%);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow: 0 10px 40px rgba(35, 31, 29, 0.06);
+}
+
+.cform__form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px 20px;
+}
+
+.cform__field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.is-full {
+  grid-column: 1 / -1;
+}
+
+.cform__label {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+.cform__req {
+  color: var(--accent);
+}
+
+.cform__field input,
+.cform__field select,
+.cform__field textarea {
+  width: 100%;
+  padding: 16px 20px;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.75);
+  font: inherit;
+  font-size: 16px;
+  color: var(--ink);
+  outline: none;
+  transition: border-color 0.25s, box-shadow 0.25s, background 0.25s;
+}
+
+.cform__field textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+.cform__field input:hover,
+.cform__field select:hover,
+.cform__field textarea:hover {
+  border-color: rgba(35, 31, 29, 0.3);
+}
+
+.cform__field input:focus,
+.cform__field select:focus,
+.cform__field textarea:focus {
+  border-color: var(--ink);
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(168, 103, 42, 0.15);
+}
+
+.cform__field.has-error input,
+.cform__field.has-error select,
+.cform__field.has-error textarea {
+  border-color: #b3412f;
+}
+
+.cform__select {
+  position: relative;
+}
+
+.cform__select select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 52px;
+  cursor: pointer;
+}
+
+.cform__select svg {
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: var(--ink-soft);
+}
+
+.cform__error {
+  overflow: hidden;
+  font-size: 13px;
+  color: #b3412f;
+}
+
+/* Footer / submit */
+.cform__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 6px;
+}
+
+.cform__fail {
+  margin: 0;
+  max-width: 340px;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #b3412f;
+}
+
+.cform__submit {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  padding: 20px 34px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  transition: opacity 0.25s;
+}
+
+.cform__submit:disabled {
+  opacity: 0.7;
+  cursor: progress;
+}
+
+.cform__spin {
+  animation: cform-spin 0.9s linear infinite;
+}
+
+@keyframes cform-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Sent state */
+.cform__sent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 48px 16px;
+}
+
+.cform__sent-icon {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--ink);
+  color: #fff;
+}
+
+.cform__sent-title {
+  margin: 28px 0 0;
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.cform__sent-text {
+  max-width: 400px;
+  margin: 12px 0 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+.cform__again {
+  margin-top: 28px;
+  padding: 6px 2px;
+  font-size: 15px;
+  font-weight: 500;
+  border-bottom: 1.5px solid var(--ink);
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .cform__frame {
+    grid-template-columns: 1fr;
+    gap: 48px;
+    padding: 64px 36px;
+  }
+  .cform__intro {
+    position: static;
+    max-width: 640px;
+  }
+}
+
+@media (max-width: 560px) {
+  .cform {
+    padding: 0 10px 10px;
+  }
+  .cform__frame {
+    padding: 44px 20px 24px;
+    border-radius: 28px;
+    gap: 36px;
+  }
+  .cform__lead {
+    font-size: 17px;
+  }
+  .cform__card {
+    padding: 24px 20px;
+  }
+  .cform__form {
+    grid-template-columns: 1fr;
+  }
+  .cform__submit {
+    width: 100%;
+    justify-content: center;
+  }
+}

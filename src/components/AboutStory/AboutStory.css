@@ -1,0 +1,177 @@
+.story {
+  padding: 12px;
+}
+
+.story__frame {
+  position: relative;
+  padding: 120px 48px 64px;
+  border-radius: var(--radius-xl);
+  background: var(--cream-soft);
+  overflow: hidden;
+}
+
+/* ---------- Header ---------- */
+.story__head {
+  max-width: 900px;
+  margin-bottom: 96px;
+}
+
+.story__eyebrow {
+  margin: 0 0 22px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: rgba(35, 31, 29, 0.5);
+}
+
+.story__title {
+  margin: 0;
+  font-size: clamp(40px, min(5.6vw, 9vh), 84px);
+  font-weight: 300;
+  letter-spacing: -0.035em;
+  line-height: 1;
+}
+
+.story__line {
+  display: block;
+}
+
+.story__word-mask {
+  display: inline-block;
+  overflow: hidden;
+  padding-bottom: 0.14em;
+  margin-bottom: -0.14em;
+  margin-right: 0.22em;
+  vertical-align: top;
+}
+
+.story__word {
+  display: inline-block;
+}
+
+.story__word.is-accent {
+  color: var(--accent);
+}
+
+.story__body {
+  margin-top: 44px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  max-width: 1000px;
+}
+
+.story__paragraph {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.7;
+  color: rgba(35, 31, 29, 0.72);
+}
+
+/* ---------- Milestones ---------- */
+.story__milestones-title {
+  margin: 0 0 48px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: rgba(35, 31, 29, 0.5);
+}
+
+.story__track {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  position: relative;
+}
+
+.story__milestone {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 28px;
+}
+
+.story__milestone-dot {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.story__milestone-line {
+  position: absolute;
+  top: 5px;
+  left: 12px;
+  right: -32px;
+  height: 1px;
+  background: var(--line);
+}
+
+.story__milestone-year {
+  font-size: clamp(28px, 3vw, 38px);
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.story__milestone-name {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.story__milestone-text {
+  margin: 4px 0 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1200px) {
+  .story__frame {
+    padding: 100px 36px 48px;
+  }
+  .story__head {
+    margin-bottom: 72px;
+  }
+  .story__track {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+}
+
+@media (max-width: 900px) {
+  .story__frame {
+    padding: 88px 24px 40px;
+    border-radius: 28px;
+  }
+  .story__body {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 560px) {
+  .story {
+    padding: 10px;
+  }
+  .story__frame {
+    padding: 80px 20px 36px;
+    border-radius: 28px;
+  }
+  .story__track {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .story__milestone-line {
+    display: none;
+  }
+}
