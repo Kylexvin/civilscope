@@ -1,0 +1,242 @@
+.why {
+  padding: 12px;
+}
+
+.why__frame {
+  position: relative;
+  padding: 120px 48px 48px;
+  border-radius: var(--radius-xl);
+  background: var(--cream);
+  overflow: hidden;
+}
+
+/* ---------- Header ---------- */
+.why__head {
+  max-width: 780px;
+  margin-bottom: 56px;
+}
+
+.why__eyebrow {
+  margin: 0 0 22px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: rgba(35, 31, 29, 0.5);
+}
+
+.why__title {
+  margin: 0;
+  font-size: clamp(40px, min(5.6vw, 9vh), 84px);
+  font-weight: 300;
+  letter-spacing: -0.035em;
+  line-height: 1;
+}
+
+.why__line {
+  display: block;
+}
+
+.why__word-mask {
+  display: inline-block;
+  overflow: hidden;
+  padding-bottom: 0.14em;
+  margin-bottom: -0.14em;
+  margin-right: 0.22em;
+  vertical-align: top;
+}
+
+.why__word {
+  display: inline-block;
+}
+
+.why__word.is-accent {
+  color: var(--accent);
+}
+
+/* ---------- Body ---------- */
+.why__body {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 64px;
+  align-items: start;
+}
+
+/* Left — reasons */
+.why__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.why__item {
+  position: relative;
+  cursor: pointer;
+}
+
+.why__item-head {
+  display: grid;
+  grid-template-columns: 56px 1fr auto;
+  align-items: center;
+  gap: 20px;
+  padding: 24px 8px;
+}
+
+.why__index {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+
+.why__item-title {
+  font-size: clamp(20px, 2.4vh, 26px);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+.why__item-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.why__item-body {
+  overflow: hidden;
+  padding: 0 8px 20px 76px;
+}
+
+.why__item-text {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+  max-width: 520px;
+}
+
+.why__item-tag {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.why__rule {
+  display: block;
+  height: 1px;
+  background: var(--line);
+  margin: 0 8px;
+}
+
+/* Right — about */
+.why__about {
+  position: sticky;
+  top: 120px;
+  padding: 36px 36px 32px;
+  border-radius: var(--radius-lg);
+  background: var(--ink);
+  color: var(--cream-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.why__about-label {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: rgba(246, 242, 236, 0.55);
+}
+
+.why__about-text {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.65;
+  font-weight: 300;
+  color: rgba(246, 242, 236, 0.88);
+}
+
+.why__about-cta {
+  margin-top: 12px;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 8px 8px 24px;
+  border-radius: 999px;
+  background: var(--cream-soft);
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.why__about-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--cream-soft);
+  display: grid;
+  place-items: center;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1200px) {
+  .why__frame {
+    padding: 100px 36px 40px;
+  }
+  .why__body {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .why__about {
+    position: relative;
+    top: auto;
+    padding: 28px 28px 26px;
+  }
+}
+
+@media (max-width: 900px) {
+  .why__frame {
+    padding: 88px 24px 32px;
+    border-radius: 28px;
+  }
+  .why__head {
+    margin-bottom: 40px;
+  }
+  .why__item-head {
+    grid-template-columns: 40px 1fr auto;
+    gap: 14px;
+    padding: 20px 4px;
+  }
+  .why__item-body {
+    padding: 0 4px 18px 54px;
+  }
+  .why__item-icon {
+    width: 38px;
+    height: 38px;
+  }
+}
+
+@media (max-width: 560px) {
+  .why {
+    padding: 10px;
+  }
+  .why__frame {
+    padding: 80px 20px 28px;
+    border-radius: 28px;
+  }
+  .why__about-text {
+    font-size: 15px;
+  }
+}

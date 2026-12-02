@@ -1,0 +1,12 @@
+:root {
+  --cream: #e4e3ef;
+  --cream-soft: #f6f2ec;
+  --ink: #231f1d;
+  --ink-soft: rgba(35, 31, 29, 0.62);
+  --accent: #a8672a;
+  --line: rgba(35, 31, 29, 0.12);
+  --radius-xl: 36px;
+  --radius-lg: 32px;
+  --font: "Outfit", system-ui, sans-serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
